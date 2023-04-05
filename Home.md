@@ -22,3 +22,13 @@ Secure Video File service is designed to provide users with a secure and innovat
 ## About repository
 
 The Github repository "secureVideoFileSpring" is a project developed using the Spring Boot framework that provides a secure and innovative way of storing and sharing valuable files. The project leverages Google Drive API to store and retrieve data and supports user authentication and authorization. The repository contains the source code and necessary configuration files to deploy the application. It is an open-source project, providing developers with an opportunity to explore the code and contribute to the development of the project. The repository also includes documentation on how to set up and deploy the application. In addition to leveraging Google Drive API, the "secureVideoFileSpring" repository provides all the necessary documentation on how to set up and deploy the Secure Video File service. The repository includes detailed instructions on how to obtain and set up the required credentials, users and google drives
+
+## All Secure Video File repositories
+
+- link to web app repo
+- link to parent repo
+- link to android app repo
+
+## Contacts
+
+[Contact us for further inquiries about Secure Video File service](securevideofile@gmail.com)
