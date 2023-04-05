@@ -31,4 +31,5 @@ The Github repository "secureVideoFileSpring" is a project developed using the S
 
 ## Contacts
 
-[Contact us for further inquiries about Secure Video File service](securevideofile@gmail.com)
+Contact us for further inquiries about Secure Video File service
+- securevideofile@gmail.com
