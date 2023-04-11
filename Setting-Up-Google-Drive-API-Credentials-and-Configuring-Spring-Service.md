@@ -26,7 +26,6 @@ Configuring the Spring service is a straightforward process that can be accompli
 1. Clone the project from GitHub, and navigate to the project folder.
 2. Add the downloaded client-secret.json file to the project folder.
 3. Run the application.
-4. Call the configuration endpoint specified in the FileConversionController using Postman.
-5. You will receive a URL that will take you to sign up with the Gmail account that you used in the Google Drive API setup.
-6. Your credentials will be stored in the driveCredentials folder.
-7. Congratulations! You are all set and ready to use the service.
+4. You will receive a URL that will take you to sign up with the Gmail account that you used in the Google Drive API setup.
+5. Your credentials will be stored in the driveCredentials folder.
+6. Congratulations! You are all set and ready to use the service.
