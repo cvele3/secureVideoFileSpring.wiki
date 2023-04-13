@@ -28,6 +28,7 @@ The Github repository "secureVideoFileSpring" is a project developed using the S
 - https://github.com/Realman78/SecureVideoFile-web
 - https://github.com/Realman78/SecureVideoFile-API
 - https://github.com/cvele3/SecureVideoFile
+- https://github.com/cvele3/secureVideoFileSpring
 
 ## Contacts
 
