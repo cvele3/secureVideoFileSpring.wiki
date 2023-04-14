@@ -54,13 +54,12 @@ Of course, a function exists to reverse this process since we obviously need to 
 
 
 
-`
-
-   public byte[] convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
+`   public byte[] convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
 
         log.info("\t \t Converting images to binary string..");
 
 
+        // Read each image and convert to binary string
         StringBuilder sb = new StringBuilder();
         int totalPixels = extractNumber(videoName);
 
@@ -71,10 +70,12 @@ Of course, a function exists to reverse this process since we obviously need to 
 
         log.info("\t \t Converting binary string to bytes..");
 
+        // Convert binary string to byte array
         byte[] fileContent = BinaryUtil.fromBinaryString(binaryString2);
 
         log.info("\t \t Decrypting bytes..");
 
+        // Decrypt File byte[]
         try {
             fileContent = FileEncryptionUtil.decryptFile(fileContent, password);
         } catch (Exception e) {
