@@ -52,8 +52,9 @@ First, the bytes are rendered from an input file (which the user wishes to store
 Of course, a function exists to reverse this process since we obviously need to download the data from the storage as well, not just upload it.
 
 
-public byte[] convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
 
+public byte[] convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
+        
         log.info("\t \t Converting images to binary string..");
 
         StringBuilder sb = new StringBuilder();
