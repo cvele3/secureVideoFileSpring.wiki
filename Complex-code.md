@@ -49,13 +49,12 @@ First, the bytes are rendered from an input file (which the user wishes to store
     }
 
 
-Of course, a function exists to reverse this process since we obviously need to download the data from the storage as well, not just upload it.
+Of course, a function (convertImageListToFile) exists to reverse this process since we obviously need to download the data from the storage as well, not just upload it.
 
 
 
 
-`
-    public bytes convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
+
 
         log.info("\t \t Converting images to binary string..");
 
@@ -85,5 +84,4 @@ Of course, a function exists to reverse this process since we obviously need to 
 
 
         return fileContent;
-    }
-`
+    
