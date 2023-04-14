@@ -9,6 +9,7 @@ First, the bytes are rendered from an input file (which the user wishes to store
     public Pair<List<BufferedImage>, String> convertFileToImageList(MultipartFile file, String password, String name) {
 
         log.info("\t \t Getting bytes from file and encrypting them..");
+
         byte[] fileContent = ByteArrayUtil.readMultipartFileToByteArray(file);
 
         try {
@@ -19,9 +20,11 @@ First, the bytes are rendered from an input file (which the user wishes to store
 
 
         log.info("\t \t Converting encrypted bytes to binary string..");
+
         String binaryString = ByteArrayUtil.toBinaryString(fileContent);
         int totalPixels = binaryString.length();
         String videoName = name + "-" + totalPixels;
+
 
         log.info("\t \t Converting binary string to buffered images..");
 
