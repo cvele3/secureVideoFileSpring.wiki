@@ -4,7 +4,8 @@ The core code of the project could largely be considered the bytes to images con
 First, the bytes are rendered from an input file (which the user wishes to store in the storage). Second, it is necessary to encrypt those bytes to insure security in our storage service. Third, we need to represent the (encrypted) bytes as pixel data, currently, we are using 8 pixels for each byte, where a black or white pixel is representative of 0 or 1, respectively. Lastly, we need to parse the generated binary matrix to BufferedImages so it can later be converted into a video.
 <br>
 
-`  @Override
+`
+
     public Pair<List<BufferedImage>, String> convertFileToImageList(MultipartFile file, String password, String name) {
 
         log.info("\t \t Getting bytes from file and encrypting them..");
