@@ -55,6 +55,7 @@ Of course, a function exists to reverse this process since we obviously need to 
 
 
 `
+
 public byte[] convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
 
         log.info("\t \t Converting images to binary string..");
