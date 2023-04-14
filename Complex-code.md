@@ -47,3 +47,36 @@ First, the bytes are rendered from an input file (which the user wishes to store
 
         return new Pair<>(imageList, videoName);
     }`
+
+
+Of course, a function exists to reverse this process since we obviously need to download the data from the storage as well, not just upload it.
+
+`
+public byte[] convertImageListToFile(List<BufferedImage> listOfImages, String password, String videoName) {
+
+        log.info("\t \t Converting images to binary string..");
+
+        StringBuilder sb = new StringBuilder();
+        int totalPixels = extractNumber(videoName);
+
+        sb.append(ImageUtil.getBinaryStringFromImageList(listOfImages));
+
+        String binaryString2 = sb.toString();
+        binaryString2 = binaryString2.substring(0, totalPixels);
+
+
+        log.info("\t \t Converting binary string to bytes..");
+        byte[] fileContent = BinaryUtil.fromBinaryString(binaryString2);
+
+        log.info("\t \t Decrypting bytes..");
+        try {
+            fileContent = FileEncryptionUtil.decryptFile(fileContent, password);
+        } catch (Exception e) {
+            throw new FileEncryptionException(StatusCode.FILE_DECRYPTION_ERROR, e.getMessage());
+        }
+
+
+        return fileContent;
+    }`
+
+
