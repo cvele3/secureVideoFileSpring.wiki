@@ -58,8 +58,6 @@ Of course, a function (convertImageListToFile) exists to reverse this process si
 
         log.info("\t \t Converting images to binary string..");
 
-
-        // Read each image and convert to binary string
         StringBuilder sb = new StringBuilder();
         int totalPixels = extractNumber(videoName);
 
@@ -68,14 +66,14 @@ Of course, a function (convertImageListToFile) exists to reverse this process si
         String binaryString2 = sb.toString();
         binaryString2 = binaryString2.substring(0, totalPixels);
 
+
         log.info("\t \t Converting binary string to bytes..");
 
-        // Convert binary string to byte array
         byte[] fileContent = BinaryUtil.fromBinaryString(binaryString2);
+
 
         log.info("\t \t Decrypting bytes..");
 
-        // Decrypt File byte[]
         try {
             fileContent = FileEncryptionUtil.decryptFile(fileContent, password);
         } catch (Exception e) {
