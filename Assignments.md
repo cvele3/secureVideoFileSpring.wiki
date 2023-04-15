@@ -12,7 +12,7 @@ Current finished assignments of the team members.
 
 <br>
 
-<b> Marin Dedić -</b> 
+<b> Marin Dedić -</b> handled the entire API service, including FILE and USER CRUD functionality, as well as creating the React project boilerplate and designing the web interface.
 
 <br>
 
