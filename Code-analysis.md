@@ -15,6 +15,9 @@
 <br>
 <b>Jm</b> -> Javadoc method coverage
 <br>
+
 ![javaDocCoverage](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/cc873909-55b4-4fa9-af1b-7032a2c09534)
+
 <br>
+
 ![classesIssues](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/3ca420b7-be84-4003-b7dd-cd0e6dca081f)
