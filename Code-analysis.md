@@ -5,7 +5,8 @@
 ![linesOfCode](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/7419a538-5085-4c66-ba8c-c984aa76c10d)
 
 <br>
-![fileTypes](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/fa0034ec-803f-4e36-86c4-ec787e5b46d7)
+
+![fileTypes](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/9aabbb38-deea-4796-b293-433155fad33a)
 
 <br>
 <b>Jf</b> -> Javadoc filed coverage
@@ -14,7 +15,7 @@
 <br>
 <b>Jm</b> -> Javadoc method coverage
 <br>
-![javaDocCoverage](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/02ca80d3-7ae7-4c4b-8251-6325da02012d)
+![javaDocCoverage](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/91392403-479d-4a90-b464-f2eb57fb5711)
 
 <br>
 
