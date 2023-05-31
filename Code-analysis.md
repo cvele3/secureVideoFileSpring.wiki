@@ -1,4 +1,5 @@
-LOC -> lines of code
+<b>LOC</b> -> lines of code
+<br>
 NCLOC -> non-comment lines of code
 ![linesOfCode](https://github.com/cvele3/secureVideoFileSpring/assets/78024969/7419a538-5085-4c66-ba8c-c984aa76c10d)
 <br>
